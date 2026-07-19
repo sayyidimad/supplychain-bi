@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: oltp
+    description: >
+      Skema OLTP ternormalisasi DataCo Supply Chain (hasil load dari
+      DataCoSupplyChain.csv ke PostgreSQL pada tahap sebelumnya).
+    schema: public          # ganti sesuai nama schema OLTP-mu di Postgres
+    tables:
+      - name: departments
+      - name: categories
+      - name: products
+      - name: customers
+      - name: orders
+      - name: order_items
